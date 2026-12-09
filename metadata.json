@@ -1,0 +1,6 @@
+{
+  "name": "Scout Morse Field Manual",
+  "description": "Create and download Retro Scout Field Manual Morse code challenge cards for kids, completely offline with zero AI dependencies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
